@@ -191,6 +191,7 @@
 
   .toggle { display:inline-flex; border:1px solid var(--line); flex-shrink:0; }
   .toggle button { background: transparent; border:0; color: var(--fg2); font: inherit; font-size: 14px; font-weight:600; padding: 6px 12px; cursor:pointer; white-space:nowrap; }
+  @media (max-width:600px) { .toggle { flex-wrap:wrap; max-width:100%; } }
   .toggle button.active { background: var(--fg); color: var(--bg); }
 
   #peakerMap { height: 380px; margin-top:4px; background: var(--bg2); }
